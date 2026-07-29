@@ -11,73 +11,72 @@ Advisor: Dr. Douglas L. Crawford
 B.S. Biological Oceanography, University of Washington	2003
 Professional Experience
 Research Biologist, Northwest Fisheries Science Center, NOAA	06/22/2020-present
-•	Application of molecular techniques including metabarcoding of eDNA to assess fisheries relevant community biodiversity in multiple habitats including deep-sea coral, groundfish communities, open ocean eukaryotic communities, predatory-prey relationships, anadromous fish, marine mammals, and untrawlable habitat assessment
-•	Laboratory development and application of qPCR assays for eDNA species detection and abundance.
-•	Laboratory preparation of amplicon, genome skimming and RAD-tag sequencing libraries
-•	Development of computational pipelines for analysis of metabarcoding, genome skimming, and RAD-tag data sets
-•	Application of bioinformatics tools to large next-generation sequencing data sets
-•	Population genetics and connectivity analyses of deep-sea corals using RAD-tag sequencing
-•	RAD-tag sequencing for cryptic species identification and marker development in deep-sea corals
-•	Research cruise planning for multi-mission field research activities 
-•	Participation and direction of at-sea field collections of deep-sea coral, sponge, eDNA and fisheries samples
-•	Deep-sea coral and sponge taxonomic identification through DNA barcoding and morphological methods, including scanning electron microscopy (SEM).
-•	Experience with data archive portals including NCBI, NOAA Deep-sea coral portal, OBIS, Geome
-•	Certified IUCN Red List Assessor
-•	Research coordinator for the Deep-sea Coral Research and Technology Program West Coast Research Initiative
-•	Developed and maintained collaborative relationships with the Ocean Exploration Trust, research teams across NOAA line offices, academic researchers including Boston University, and the Smithsonian Institution.
-•	Proposal writing, grant award for FY2022 NOAA Ocean Exploration NOFO “Exploring the Biodiversity of Remote Pacific Ocean Deep-Sea Coral Communities With eDNA”
-•	Presentation at national and international meetings and workshops, workshop organization 
-•	Professional lectures and outreach activities for University groups including GEOMAR, public outreach groups, and classrooms
-•	Publication of research in scientific journals (see below)
+ •	Application of molecular techniques including metabarcoding of eDNA to assess fisheries relevant community biodiversity in multiple habitats including deep-sea coral, groundfish communities, open ocean  eukaryotic communities, predatory-prey relationships, anadromous fish, marine mammals, and untrawlable habitat assessment
+ •	Laboratory development and application of qPCR assays for eDNA species detection and abundance.
+ •	Laboratory preparation of amplicon, genome skimming and RAD-tag sequencing libraries
+ •	Development of computational pipelines for analysis of metabarcoding, genome skimming, and RAD-tag data sets
+ •	Application of bioinformatics tools to large next-generation sequencing data sets
+ •	Population genetics and connectivity analyses of deep-sea corals using RAD-tag sequencing
+ •	RAD-tag sequencing for cryptic species identification and marker development in deep-sea corals
+ •	Research cruise planning for multi-mission field research activities 
+ •	Participation and direction of at-sea field collections of deep-sea coral, sponge, eDNA and fisheries samples
+ •	Deep-sea coral and sponge taxonomic identification through DNA barcoding and morphological methods, including scanning electron microscopy (SEM).
+ •	Experience with data archive portals including NCBI, NOAA Deep-sea coral portal, OBIS, Geome
+ •	Certified IUCN Red List Assessor
+ •	Research coordinator for the Deep-sea Coral Research and Technology Program West Coast Research Initiative
+ •	Developed and maintained collaborative relationships with the Ocean Exploration Trust, research teams across NOAA line offices, academic researchers including Boston University, and the Smithsonian Institution.
+ •	Proposal writing, grant award for FY2022 NOAA Ocean Exploration NOFO “Exploring the Biodiversity of Remote Pacific Ocean Deep-Sea Coral Communities With eDNA”
+ •	Presentation at national and international meetings and workshops, workshop organization 
+ •	Professional lectures and outreach activities for University groups including GEOMAR, public outreach groups, and classrooms
+ •	Publication of research in scientific journals (see below)
 
 NOAA Detail: 
 Science Lead, Deep Sea Coral Research and Technology Program, NOAA 03/01/2023- 12/31/2023
 
 Molecular Geneticist III, Lynker Technologies LLC	03/31/2018-06/21/2020
 Under contract to Conservation Biology, Northwest Fisheries Science Center, NOAA
-•	Population genetics and connectivity of deep-sea corals using RAD-tag sequencing
-•	RAD-tag sequencing for cryptic species identification and novel SNP development in deep-sea corals
-•	Next-generation sequencing of environmental DNA (eDNA) samples from deep-sea coral communities to asses community diversity. Development and application of qPCR assays for eDNA species detection.
-•	Analysis of large next generation sequencing data sets from eDNA and RAD-tag studies in deep-sea corals
-•	Deep-sea coral and sponge taxonomic identification through DNA barcoding and traditional taxonomic methods, including scanning electron microscopy (SEM).
-•	Research coordinator for the Deep-sea Coral Research and Technology Program West Coast Research Initiative
-•	Field collections of deep-sea coral and sponges, eDNA samples from research cruises
-•	Presentation at national and international meetings and workshops, workshop organization.
-•	Publication of research in scientific journals 
+ •	Population genetics and connectivity of deep-sea corals using RAD-tag sequencing
+ •	RAD-tag sequencing for cryptic species identification and novel SNP development in deep-sea corals
+ •	Next-generation sequencing of environmental DNA (eDNA) samples from deep-sea coral communities to asses community diversity. Development and application of qPCR assays for eDNA species detection.
+ •	Analysis of large next generation sequencing data sets from eDNA and RAD-tag studies in deep-sea corals
+ •	Deep-sea coral and sponge taxonomic identification through DNA barcoding and traditional taxonomic methods, including scanning electron microscopy (SEM).
+ •	Research coordinator for the Deep-sea Coral Research and Technology Program West Coast Research Initiative
+ •	Field collections of deep-sea coral and sponges, eDNA samples from research cruises
+ •	Presentation at national and international meetings and workshops, workshop organization.
+ •	Publication of research in scientific journals 
 
 NRC Research Associate	12/3/2012-2/3/2018
 Conservation Biology, Northwest Fisheries Science Center, NOAA
-•	Deep-sea coral and sponge taxonomic identification through DNA barcoding and traditional taxonomic methods, including scanning electron microscopy (SEM).
-•	Next-generation sequencing of environmental DNA (eDNA) samples from deep-sea coral communities. Development and application of qPCR assays for eDNA species detection.
-•	RAD-tag sequencing in deep-sea corals for marker development, population genetics studies, and cryptic species identification.
-•	eDNA analysis of marine mammals
-•	Field collection of eDNA samples during research cruises
-•	Presentation at national and international meetings and workshops, workshop organization.
-•	Publication of research in scientific journals.
+ •	Deep-sea coral and sponge taxonomic identification through DNA barcoding and traditional taxonomic methods, including scanning electron microscopy (SEM).
+ •	Next-generation sequencing of environmental DNA (eDNA) samples from deep-sea coral communities. Development and application of qPCR assays for eDNA species detection.
+ •	RAD-tag sequencing in deep-sea corals for marker development, population genetics studies, and cryptic species identification.
+ •	eDNA analysis of marine mammals
+ •	Field collection of eDNA samples during research cruises
+ •	Presentation at national and international meetings and workshops, workshop organization.
+ •	Publication of research in scientific journals.
 
 Research Associate 	09/01/2009-11/30/2012
 School of Aquatic and Fishery Sciences, University of Washington
-
-•	Work focused on anadromous salmonids including Chinook, sockeye and chum salmon.
-•	Implemented the RAD tag sequencing program for salmonids.
-•	SNP development for Chinook, sockeye, and chum salmon via RAD tag sequencing and next-generation transcriptome sequencing.  
-•	Bioinformatics annotation of the sockeye transcriptome.
-•	Development of linkage maps for Chinook and sockeye salmon, application in genome-wide association studies for temperature tolerance.
-•	Design of qPCR based Taqman assays for high-throughput genotyping of salmonids.
-•	Genetic stock identification of returning sockeye for the Bristol Bay Fisherman’s Association
-•	Hatchery spawning and rearing of salmonids for genetic mapping families
-•	Presentation of findings at scientific meetings, publication in scientific journals
+ •	Work focused on anadromous salmonids including Chinook, sockeye and chum salmon.
+ •	Implemented the RAD tag sequencing program for salmonids.
+ •	SNP development for Chinook, sockeye, and chum salmon via RAD tag sequencing and next-generation transcriptome sequencing.  
+ •	Bioinformatics annotation of the sockeye transcriptome.
+ •	Development of linkage maps for Chinook and sockeye salmon, application in genome-wide association studies for temperature tolerance.
+ •	Design of qPCR based Taqman assays for high-throughput genotyping of salmonids.
+ •	Genetic stock identification of returning sockeye for the Bristol Bay Fisherman’s Association
+ •	Hatchery spawning and rearing of salmonids for genetic mapping families
+ •	Presentation of findings at scientific meetings, publication in scientific journals
 
 Graduate Teaching Assistant	01/2008-05/2008
 Biology, University of Miami
-•	Lectures and undergraduate student supervision for Comparative Physiology course
+ •	Lectures and undergraduate student supervision for Comparative Physiology course
 
 Graduate Research Assistant	 08/2003-05/2009
 Marine Biology and Ecology, University of Miami
-•	Microarray gene-expression studies in Fundulus grandis.
-•	Metabolic measurements for hypoxia response in Fundulus grandis.
-•	Field collection of live Fundulus spp. for gene expression research
-•	Genome annotation and bioinformatics in Micromonas
+ •	Microarray gene-expression studies in Fundulus grandis.
+ •	Metabolic measurements for hypoxia response in Fundulus grandis.
+ •	Field collection of live Fundulus spp. for gene expression research
+ •	Genome annotation and bioinformatics in Micromonas
 
 Grants and Fellowship Awards
 Principal Investigator, NOAA Ocean Exploration FY2022 NOFO	$214,000 FY 2022-FY2023
