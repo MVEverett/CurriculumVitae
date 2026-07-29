@@ -1,5 +1,4 @@
-# CurriculumVitae
-Meredith Everett, PhD
+# Meredith V. Everett, PhD
  
 github.com/MVEverett/CurriculumVitae
 scholar.google.com/citations?user=A5KeVkAAAAAJ 
